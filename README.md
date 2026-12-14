@@ -2,7 +2,7 @@
 
 An Excel model that compares a textbook SIP projection (assumed 12% return) with the real result of a SIP in the Axis Nifty 50 Index Fund (Direct, Growth), Dec 2021 to Nov 2026.
 
-![Dashboard](images/dashboard.png)
+![Dashboard](dashboard.png)
 
 ## Key findings
 
